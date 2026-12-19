@@ -10,8 +10,8 @@
     <ServerGarbageCollection>false</ServerGarbageCollection>
     <ConcurrentGarbageCollection>false</ConcurrentGarbageCollection>
     <ApplicationIcon>Icon.ico</ApplicationIcon>
-    <AssemblyVersion>2.13.0.16</AssemblyVersion>
-    <FileVersion>2.13.0.16</FileVersion>
+    <AssemblyVersion>2.14.0.17</AssemblyVersion>
+    <FileVersion>2.14.0.17</FileVersion>
     <Company>Yu Kobayashi</Company>
     <PackageProjectUrl>https://github.com/yukoba/AudioTranscription</PackageProjectUrl>
     <RepositoryUrl>https://github.com/yukoba/AudioTranscription</RepositoryUrl>
