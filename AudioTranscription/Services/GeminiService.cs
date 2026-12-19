@@ -64,7 +64,7 @@ public class GeminiService
         };
 
         var response = await _client.Models.GenerateContentAsync(
-            "gemini-4-hydrogen",
+            "gemini-helium",
             content,
             config
         );
